@@ -19,4 +19,8 @@ Visualización de distribuciones con histogramas y boxplots para identificar out
 Conclusiones y recomendaciones.
 
 # Abrir en Google Colab
-En google Colab darle Nuevo Notebook, ir a File y presionar 'Subir Notebook' ir a GitHub y buscar por nombre de usuario tatimq30/sprint...
+-Abrir Google Colab y crear un nuevo notebook.
+-Ir a "Archivo" luego "Subir notebook" y buscar la pestaña GitHub, buscar tatimq30/sprint6... y seleccionar el notebook.
+-Crear una carpeta llamada datasets en el panel de archivos de Colab y subir ahí los tres CSV del repositorio.
+-Importar las librerías necesarias: numpy, pandas, seaborn, matplotlib.pyplot.
+-Ejecutar todas las celdas de inicio a fin.
